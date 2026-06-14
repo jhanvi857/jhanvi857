@@ -1,7 +1,6 @@
 # *Hi, I'm Jhanvi patel!* <img src="https://user-images.githubusercontent.com/74038190/212284087-bbe7e430-757e-4901-90bf-4cd2ce3e1852.gif" height="30" width="36" alt="">
 
-- 2nd Year CS undergrad
-- Strengthening my DSA and CP skills on Leetcode & codeforces.
+- 2nd Year CS undergrad strengthening DSA and CP skills on Leetcode & codeforces.
 - Building distributed systems & developer tools in Go + Java
 ---
 ## DSA and CP Profiles
