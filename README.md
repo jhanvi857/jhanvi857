@@ -1,14 +1,13 @@
 # *Hi, I'm Jhanvi patel!* <img src="https://user-images.githubusercontent.com/74038190/212284087-bbe7e430-757e-4901-90bf-4cd2ce3e1852.gif" height="30" width="36" alt="">
 
-- 2nd Year CS undergrad strengthening DSA and CP skills on Leetcode & codeforces.
-- Building distributed systems & developer tools in Go + Java
+- 3rd Year CS undergrad strengthening DSA and CP skills on Leetcode & codeforces.
 ---
 ## DSA and CP Profiles
 
 | Platform | Stats |
 |---|---|
-| **[LeetCode](https://leetcode.com/u/jhanvi857/)** | 700+ solved · 1816 peak rating · Top 6.93% |
-| **[Codeforces](https://codeforces.com/profile/jhanvi857)** | Specialist · Max rating 1500 |
+| **[LeetCode profile](https://leetcode.com/u/jhanvi857/)** | 700+ solved · 1816 peak rating · Top 6.93% |
+| **[Codeforces profile](https://codeforces.com/profile/jhanvi857)** | Specialist · Max rating 1500 |
 
 <!-- <div>
   <img src="https://leetcode-badge-showcase.vercel.app/api?username=jhanvi857&theme=dark" height="200px" />
@@ -23,9 +22,9 @@
 | ----------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------- |
 | **[GitResolve](https://github.com/jhanvi857/gitresolve)**           | A locally executed, safety-first Git merge conflict resolver with syntax-aware classification, structured data merging, and full decision auditability. | Go, Git Internals                                          |
 | **[NioFlow](https://github.com/jhanvi857/coreHTTP)**                 | A lightweight Java 17 HTTP micro-framework with explicit routing, middleware composition, and production-focused runtime controls.                                                                                                | Java 17             |
+| **[DocStream](https://github.com/jhanvi857/DocStream)** | A highly scalable collaborative document editor like Google Docs | Golang, Typescript |
 | **[Arbiter](https://github.com/jhanvi857/Arbiter)** | Machine Learning-assisted Database Query Optimizer | Python, Typescript |
 | **[Meridian](https://github.com/jhanvi857/Meridian)**                     | replaces a traditional B-Tree index with a 2-stage Recursive Model Index (RMI).| Python, RMI            |
-| **[DocStream](https://github.com/jhanvi857/DocStream)** | A highly scalable collaborative document editor like Google Docs | Golang, Typescript |
 | **[Evora](https://github.com/jhanvi857/Evora)**                     | distributed job queue system built on top of Postgres with exactly-once idempotency guarantees and scalable worker management.| Java 17, NioFlow             |
 | **[Vexor](https://github.com/jhanvi857/Vexor)**           | A lightweight, high-performance API gateway implemented in Go. | Go, API gateway                |
 
