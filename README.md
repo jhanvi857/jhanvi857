@@ -6,7 +6,7 @@
 
 | Platform | Stats |
 |---|---|
-| **[LeetCode profile](https://leetcode.com/u/jhanvi857/)** | 750+ solved · 1816 peak rating · Top 6.93% |
+| **[LeetCode profile](https://leetcode.com/u/jhanvi857/)** | 800+ solved · 1816 peak rating · Top 6.93% |
 | **[Codeforces profile](https://codeforces.com/profile/jhanvi857)** | Specialist · Max rating 1500 |
 
 <!-- <div>
